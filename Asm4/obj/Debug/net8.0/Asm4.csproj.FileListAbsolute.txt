@@ -1,0 +1,42 @@
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\bin\Debug\net8.0\Asm4.exe
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\bin\Debug\net8.0\Asm4.deps.json
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\bin\Debug\net8.0\Asm4.runtimeconfig.json
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\bin\Debug\net8.0\Asm4.dll
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\bin\Debug\net8.0\Asm4.pdb
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\Asm4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\Asm4.AssemblyInfoInputs.cache
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\Asm4.AssemblyInfo.cs
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\Asm4.csproj.CoreCompileInputs.cache
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\Asm4.dll
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\refint\Asm4.dll
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\Asm4.pdb
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\Asm4.genruntimeconfig.cache
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Assignment 2\Asm2\Asm4\obj\Debug\net8.0\ref\Asm4.dll
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.exe
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.deps.json
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.runtimeconfig.json
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.dll
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.pdb
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.AssemblyInfoInputs.cache
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.AssemblyInfo.cs
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.csproj.CoreCompileInputs.cache
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.dll
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\refint\Asm4.dll
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.pdb
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.genruntimeconfig.cache
+C:\Users\thanh\Downloads\Layer1_Assignment\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\ref\Asm4.dll
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.exe
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.deps.json
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.runtimeconfig.json
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.dll
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\bin\Debug\net8.0\Asm4.pdb
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.AssemblyInfoInputs.cache
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.AssemblyInfo.cs
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.csproj.CoreCompileInputs.cache
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.dll
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\refint\Asm4.dll
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.pdb
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\Asm4.genruntimeconfig.cache
+C:\Users\thanh\Documents\Layer1_Assignment_FSOFT_AutoTester\Layer1_Assignment\DSA_Assignment\Asm\Asm4\obj\Debug\net8.0\ref\Asm4.dll
